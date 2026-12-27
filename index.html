@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LightDial — Kelvin, Tint &amp; Cinema ND Meter</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0c0f;
+      --surface: #16181d;
+      --hairline: #333742;
+      --text: #f5f5f7;
+      --muted: #a6aab4;
+      --warm: #ff7a1a;
+      --cool: #49a6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top center, #181c24 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    main { max-width: 740px; margin: 0 auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    .spectrum {
+      height: 4px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--warm) 0%, #fff4e3 54%, var(--cool) 100%);
+      margin: 18px 0 22px;
+    }
+    h1 { margin: 0 0 8px; font-size: 2rem; letter-spacing: -0.02em; }
+    h2 { margin: 0 0 12px; font-size: 1.15rem; }
+    p { color: var(--muted); margin: 0 0 14px; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--hairline);
+      background: #23262e;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    a.btn.primary { background: var(--text); color: var(--bg); border-color: var(--text); }
+    footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 28px; }
+    footer a { color: var(--cool); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>LightDial</h1>
+      <p>A fast Kelvin, tint, and cinema ND meter for filmmakers and video creators. Free to meter on set; one-time Pro unlock with no subscription, no account, and no ads.</p>
+      <div class="spectrum"></div>
+      <div class="links">
+        <a class="btn primary" href="./privacy.html">Privacy Policy</a>
+        <a class="btn" href="mailto:ajayahlawat@gmail.com">Support</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Key Capabilities</h2>
+      <ul>
+        <li><strong>Live Kelvin &amp; Tint (Free):</strong> Read white balance temperature (<code>2,000K–10,000K</code>) and explicit green/magenta tint (<code>G+5</code> to <code>M-5</code>) from your phone's camera.</li>
+        <li><strong>Cinema ND &amp; Exposure Triangle (Free):</strong> Calculate ND filter stops and optical density (<code>0.3/stop</code>) for your FPS, ISO, T-Stop, and Shutter Angle.</li>
+        <li><strong>Spot Metering, Hold &amp; Focal Labels (Free):</strong> Tap to spot-meter, freeze readings, and cycle 35mm-equivalent focal lengths (<code>13 / 24 / 48 / 120mm</code>).</li>
+        <li><strong>Quick Compare &amp; LEE Gels (Pro):</strong> Match two lights side by side with exact Full, 3/4, 1/2, 1/4, and 1/8 CTO/CTB gel suggestions and stop-loss notes.</li>
+        <li><strong>Per-Lens Calibration &amp; Auto-Macro Lock (Pro):</strong> Match your phone lens to a reference camera or grey card without silent lens switching.</li>
+        <li><strong>Unlimited Shot Log &amp; Crew Share Cards (Pro):</strong> Save readings with notes locally, export JSON, and share clean lighting cards to your crew.</li>
+      </ul>
+    </div>
+
+    <footer>
+      &copy; 2026 LightDial &middot; <a href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
